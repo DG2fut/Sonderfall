@@ -1,0 +1,70 @@
+AUDIO CREDITS - Sonderfall
+===========================
+All audio files used in this project are CC0 (Public Domain) or equivalent
+royalty-free licenses. No attribution is legally required, but credit is
+given here out of respect for the creators.
+
+MUSIC
+-----
+
+main_theme.mp3
+  Title: "A Cup of Tea" (Lo-fi Compilation)
+  Source: https://opengameart.org/content/lofi-compilation
+  License: CC0 (Public Domain)
+
+coffee_shop.mp3
+  Title: "Cat Caffe" (Lo-fi Compilation)
+  Source: https://opengameart.org/content/lofi-compilation
+  License: CC0 (Public Domain)
+
+melancholy.ogg
+  Title: "Emotional Piano"
+  Source: https://opengameart.org/content/emotional-piano-0
+  License: CC0 (Public Domain)
+
+tense.ogg / dark_cavern_1.ogg / dark_cavern_2.ogg
+  Title: "Dark Cavern Ambient"
+  Source: https://opengameart.org/content/dark-cavern-ambient
+  License: CC0 (Public Domain)
+
+apartment.ogg
+  Title: "Dungeon Ambience" (dungeon002.ogg)
+  Author: yd
+  Source: https://opengameart.org/content/dungeon-ambience
+  License: CC0 (Public Domain)
+
+judgement.wav
+  Title: "Judgement" (Visual Novel Character Themes)
+  Source: https://opengameart.org/content/some-character-themes-music-originally-for-visual-novel
+  License: CC0 (Public Domain)
+
+ojouslamentation.wav
+  Title: "Ojou's Lamentation" (Visual Novel Character Themes)
+  Source: https://opengameart.org/content/some-character-themes-music-originally-for-visual-novel
+  License: CC0 (Public Domain)
+
+SFX
+---
+
+click.ogg
+  Title: "UI Audio" (click1.ogg)
+  Author: Kenney (kenney.nl)
+  Source: https://kenney.nl/assets/ui-audio
+  License: CC0 (Public Domain)
+
+text_blip.ogg
+  Title: "UI Audio" (switch3.ogg)
+  Author: Kenney (kenney.nl)
+  Source: https://kenney.nl/assets/ui-audio
+  License: CC0 (Public Domain)
+
+whoosh.wav / whoosh_swish.wav
+  Title: "Swishes Sound Pack"
+  Source: https://opengameart.org/content/swishes-sound-pack
+  License: CC0 (Public Domain)
+
+whoosh_air.wav
+  Title: "Air Whoosh"
+  Author: pyranostudios
+  Source: https://opengameart.org/content/air-whoosh
+  License: CC0 (Public Domain)

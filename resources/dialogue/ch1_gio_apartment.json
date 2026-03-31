@@ -1,0 +1,221 @@
+{
+	"start": {
+		"type": "narrator",
+		"text": "Gio's apartment. It's almost aggressively clean. There are coasters on every surface. Coasters on the coffee table. Coasters on the side table. A coaster on top of another coaster. The man has a system.",
+		"mood": "observational",
+		"next": "gio_cooking"
+	},
+	"gio_cooking": {
+		"type": "narrator",
+		"text": "Gio is at the stove, stirring something that smells unreasonably good. He's wearing an apron that says 'Kiss the Cook' but someone crossed out 'Kiss' and wrote 'Respect.'",
+		"mood": "warm",
+		"next": "gio_greeting"
+	},
+	"gio_greeting": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "How was your week?",
+		"next": "player_week_response"
+	},
+	"player_week_response": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Eh. Normal. Saw Jolynn yesterday.",
+		"next": "gio_asks_jolynn"
+	},
+	"gio_asks_jolynn": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Oh, how is she? I haven't talked to her in a while.",
+		"next": "narrator_the_start"
+	},
+	"narrator_the_start": {
+		"type": "narrator",
+		"text": "This is where it starts. Not with a dramatic choice. Not with a tense confrontation. Just a normal question in a normal kitchen on a normal Tuesday.",
+		"mood": "ominous",
+		"next": "player_shes_good"
+	},
+	"player_shes_good": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "She's good. We just got coffee.",
+		"next": "gio_distant"
+	},
+	"gio_distant": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "That's nice. She seemed a little off at that group thing last month, I thought. Distant, maybe.",
+		"next": "choice_4_main"
+	},
+	"choice_4_main": {
+		"type": "choice",
+		"phase": "make_choice",
+		"choices": [
+			{
+				"text": "Yeah, she's been going through some stuff. But she's handling it.",
+				"next": "gio_asks_what_stuff"
+			},
+			{
+				"text": "She's fine. Same old Jolynn.",
+				"next": "gio_worries",
+				"relationship_effects": [
+					{"character": "gio", "dimension": "trust", "amount": 3}
+				],
+				"set_flags": {"kept_secret_at_gio": true}
+			},
+			{
+				"text": "Can we talk about something else? What are you making?",
+				"next": "gio_risotto",
+				"set_flags": {"deflected_at_gio": true}
+			}
+		]
+	},
+	"gio_asks_what_stuff": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Oh? What kind of stuff?",
+		"next": "subchoice_4a"
+	},
+	"subchoice_4a": {
+		"type": "choice",
+		"phase": "make_choice",
+		"choices": [
+			{
+				"text": "Just personal stuff. She'll be fine.",
+				"next": "gio_okay_vague"
+			},
+			{
+				"text": "She's, uh, seeing someone. Like, a therapist. Don't mention it though.",
+				"next": "gio_reacts_to_leak",
+				"set_flags": {"told_gio": true, "secret_leaked": true}
+			}
+		]
+	},
+	"gio_okay_vague": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Okay. Well, tell her I said hi.",
+		"set_flags": {"stayed_vague": true},
+		"next": "cooking_scene_kept_secret"
+	},
+	"gio_reacts_to_leak": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Oh. Wow. Yeah, no, of course I won't say anything.",
+		"next": "narrator_twelve_words"
+	},
+	"narrator_twelve_words": {
+		"type": "narrator",
+		"text": "And just like that. Twelve words. Twelve words and a promise is broken. You didn't even mean to. It just... came out. Like it was nothing. Like it was weather.",
+		"mood": "devastating",
+		"next": "cooking_scene_told_gio"
+	},
+	"gio_worries": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Good. I worry about her sometimes.",
+		"next": "player_shed_hate_that"
+	},
+	"player_shed_hate_that": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "She'd hate hearing that.",
+		"next": "gio_worry_quietly"
+	},
+	"gio_worry_quietly": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Oh, I know. That's why I worry quietly.",
+		"next": "cooking_scene_kept_secret"
+	},
+	"gio_risotto": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Risotto. And okay, sure. But let me know if she needs anything?",
+		"next": "player_will_do"
+	},
+	"player_will_do": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Will do.",
+		"next": "cooking_scene_kept_secret"
+	},
+	"cooking_scene_kept_secret": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Try this. Tell me if it needs more salt.",
+		"condition": {"type": "not_flag", "flag": "told_gio", "value": true},
+		"next": "player_incredible"
+	},
+	"player_incredible": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "...that's actually incredible.",
+		"next": "gio_i_know"
+	},
+	"gio_i_know": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "I know.",
+		"next": "player_humble"
+	},
+	"player_humble": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Humble too.",
+		"next": "gio_impeccable"
+	},
+	"gio_impeccable": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "The recipe said \"season to taste.\" My taste is impeccable. That's not bragging, that's culinary fact.",
+		"next": "end_kept_secret"
+	},
+	"end_kept_secret": {
+		"type": "end",
+		"text": "",
+		"next_scene": "ch1_street"
+	},
+	"cooking_scene_told_gio": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Try this. Tell me if it needs more salt.",
+		"condition": {"type": "flag", "flag": "told_gio", "value": true},
+		"next": "player_incredible_leaked"
+	},
+	"player_incredible_leaked": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "...that's actually incredible.",
+		"next": "gio_i_know_leaked"
+	},
+	"gio_i_know_leaked": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "I know.",
+		"next": "player_humble_leaked"
+	},
+	"player_humble_leaked": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Humble too.",
+		"next": "gio_impeccable_leaked"
+	},
+	"gio_impeccable_leaked": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "The recipe said \"season to taste.\" My taste is impeccable. That's not bragging, that's culinary fact.",
+		"next": "narrator_nice_evening"
+	},
+	"narrator_nice_evening": {
+		"type": "narrator",
+		"text": "Nice evening. Nothing's wrong. You told one person one thing and asked them not to mention it. People do that all the time and it works out. Probably.",
+		"mood": "dread",
+		"next": "end_told_gio"
+	},
+	"end_told_gio": {
+		"type": "end",
+		"text": "",
+		"next_scene": "ch1_street"
+	}
+}

@@ -1,0 +1,61 @@
+{
+	"start": {
+		"type": "narrator",
+		"text": "Your apartment. Small, cluttered, the silence pressing in after what just happened.",
+		"next": "arrive"
+	},
+	"arrive": {
+		"type": "narrator",
+		"text": "You drop your keys on the counter. The coffee shop conversation replays in your head — every word, every pause, every moment you could have said something different.",
+		"next": "phone_buzz"
+	},
+	"phone_buzz": {
+		"type": "narrator",
+		"text": "Your phone buzzes. A message from Jolynn.",
+		"next": "phone_1"
+	},
+	"phone_1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "friday. 7pm. no excuses.",
+		"next": "phone_2"
+	},
+	"phone_2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "is there actually crying about a doorknob",
+		"next": "phone_3"
+	},
+	"phone_3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "there is SO MUCH crying about doorknobs [NAME] you have no idea",
+		"next": "phone_4"
+	},
+	"phone_4": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "this man loves doorknobs more than most people love their children",
+		"next": "phone_5"
+	},
+	"phone_5": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "im bringing popcorn AND wine then",
+		"next": "phone_6"
+	},
+	"phone_6": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "this is why we're friends",
+		"next": "heading_out"
+	},
+	"heading_out": {
+		"type": "narrator",
+		"text": "You put the phone down. Gio texted earlier about trying a new recipe. Might as well head over before he burns down his kitchen.",
+		"next": "end"
+	},
+	"end": {
+		"type": "end"
+	}
+}

@@ -1,0 +1,420 @@
+{
+	"start": {
+		"type": "narrator",
+		"text": "Two days since movie night. Jolynn hasn't texted. She always texts. Not texting IS the text.",
+		"next": "gio_text_1"
+	},
+	"gio_text_1": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Hey, is everything okay between you and Jolynn? She canceled on brunch. She never cancels on brunch.",
+		"next": "gio_text_2"
+	},
+	"gio_text_2": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Did something happen?",
+		"next": "choice_7"
+	},
+	"choice_7": {
+		"type": "choice",
+		"speaker": "[NAME]",
+		"text": "",
+		"choices": [
+			{
+				"text": "She's going through something. Give her a few days.",
+				"next": "c7a_gio1"
+			},
+			{
+				"text": "I think I messed up.",
+				"next": "c7b_gio1"
+			},
+			{
+				"text": "Honestly I don't know.",
+				"next": "c7c_gio1"
+			}
+		]
+	},
+	"c7a_gio1": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Okay. Let me know if I should do anything?",
+		"next": "c7a_p1"
+	},
+	"c7a_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "I will.",
+		"next": "the_call_n1"
+	},
+	"c7b_gio1": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "What happened?",
+		"next": "c7b_p1"
+	},
+	"c7b_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Long story. Can I call you later?",
+		"next": "c7b_gio2"
+	},
+	"c7b_gio2": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "Of course. Anytime.",
+		"next": "the_call_n1"
+	},
+	"c7c_gio1": {
+		"type": "dialogue",
+		"speaker": "Gio",
+		"text": "That's not reassuring.",
+		"next": "c7c_p1"
+	},
+	"c7c_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "I know.",
+		"next": "the_call_n1"
+	},
+	"the_call_n1": {
+		"type": "narrator",
+		"text": "Your phone is ringing. It's her. Actual phone call. She hates phone calls.",
+		"next": "the_call_p1"
+	},
+	"the_call_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Hey.",
+		"next": "the_call_j1"
+	},
+	"the_call_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Hey.",
+		"next": "the_call_j2"
+	},
+	"the_call_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "So this is the part where we talk about it, I guess.",
+		"next": "the_call_p2"
+	},
+	"the_call_p2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Yeah. I guess.",
+		"next": "the_call_j3"
+	},
+	"the_call_j3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I've been sitting on this for two days and I still don't really know what to say. Which is new for me. I always know what to say. Even if it's the wrong thing.",
+		"next": "the_call_p3"
+	},
+	"the_call_p3": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Same. I've started like four texts and deleted all of them.",
+		"next": "the_call_j4"
+	},
+	"the_call_j4": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Only four? Amateur. I'm at eleven.",
+		"next": "call_branch_check"
+	},
+	"call_branch_check": {
+		"type": "narrator",
+		"text": "",
+		"condition": {
+			"type": "flag_any",
+			"flags": ["told_gio", "lied_successfully", "admitted_in_person", "lied_then_admitted", "deflected_with_concern_in_person"]
+		},
+		"next": "responsible_j1",
+		"condition_fail": "innocent_check"
+	},
+	"responsible_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "[NAME]. I need to ask you something and I need you to be straight with me.",
+		"next": "responsible_j2"
+	},
+	"responsible_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Do you actually get why I'm upset? Like, actually actually? Not \"I know I'm supposed to say sorry\" but actually understand?",
+		"next": "choice_8"
+	},
+	"choice_8": {
+		"type": "choice",
+		"speaker": "[NAME]",
+		"text": "",
+		"choices": [
+			{
+				"text": "You trusted me with something that mattered to you. And I shared it like it was mine to share. It wasn't.",
+				"next": "c8a_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "empathy", "amount": 20},
+					{"character": "jolynn", "dimension": "trust", "amount": 8}
+				],
+				"set_flags": {"demonstrated_understanding": true}
+			},
+			{
+				"text": "I broke my promise. And I know that's a big deal to you.",
+				"next": "c8b_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "respect", "amount": 8},
+					{"character": "jolynn", "dimension": "empathy", "amount": 5}
+				]
+			},
+			{
+				"text": "I think so? But I might be wrong. And I'd rather be honest about that than fake it.",
+				"next": "c8c_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": 10},
+					{"character": "jolynn", "dimension": "empathy", "amount": 5}
+				],
+				"set_flags": {"admitted_uncertainty": true}
+			},
+			{
+				"text": "I know I should be. I know the right thing to say is 'yes I understand.' But honestly... I think I'm still figuring it out.",
+				"next": "c8d_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": 3},
+					{"character": "jolynn", "dimension": "empathy", "amount": -5},
+					{"character": "jolynn", "dimension": "respect", "amount": 3}
+				]
+			}
+		]
+	},
+	"c8a_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...yeah. That's it. That's exactly it.",
+		"next": "c8a_j2"
+	},
+	"c8a_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I'm still upset. But that helps. Knowing you actually get it helps.",
+		"next": "converge_friday"
+	},
+	"c8b_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "It's not just about the promise. It's about...",
+		"next": "c8b_j2"
+	},
+	"c8b_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I don't know. Maybe that IS all it is. I can't tell anymore.",
+		"next": "converge_friday"
+	},
+	"c8c_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "That's... actually weirdly mature of you.",
+		"next": "c8c_p1"
+	},
+	"c8c_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "I have my moments.",
+		"next": "c8c_j2"
+	},
+	"c8c_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Don't push it.",
+		"next": "converge_friday"
+	},
+	"c8d_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "At least you're not lying about it.",
+		"next": "c8d_j2"
+	},
+	"c8d_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "That's a low bar but you cleared it. Barely.",
+		"next": "converge_friday"
+	},
+	"innocent_check": {
+		"type": "narrator",
+		"text": "",
+		"condition": {
+			"type": "flag",
+			"flag": "player_is_innocent",
+			"value": true
+		},
+		"next": "innocent_j1",
+		"condition_fail": "converge_friday"
+	},
+	"innocent_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I owe you an apology. For assuming it was you. That wasn't fair.",
+		"next": "innocent_p1"
+	},
+	"innocent_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "I mean... you had every reason to think it was me. I was the only one who knew.",
+		"next": "innocent_j2"
+	},
+	"innocent_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Yeah, well. Someone else knew too, apparently. Or figured it out. Or saw me at the office. I don't even know. And I took it out on you.",
+		"next": "choice_8_alt"
+	},
+	"choice_8_alt": {
+		"type": "choice",
+		"speaker": "[NAME]",
+		"text": "",
+		"choices": [
+			{
+				"text": "It's okay. You were hurt. People get accusatory when they're hurt.",
+				"next": "c8alt_a_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": 15},
+					{"character": "jolynn", "dimension": "empathy", "amount": 10},
+					{"character": "jolynn", "dimension": "closeness", "amount": 5}
+				]
+			},
+			{
+				"text": "Not gonna lie, it stung.",
+				"next": "c8alt_b_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": 10},
+					{"character": "jolynn", "dimension": "respect", "amount": 10}
+				]
+			},
+			{
+				"text": "Let's just move past it.",
+				"next": "c8alt_c_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "closeness", "amount": 5},
+					{"character": "jolynn", "dimension": "empathy", "amount": -3}
+				]
+			}
+		]
+	},
+	"c8alt_a_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "That's very understanding of you and I kind of hate it.",
+		"next": "c8alt_a_p1"
+	},
+	"c8alt_a_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Would you prefer if I was petty about it?",
+		"next": "c8alt_a_j2"
+	},
+	"c8alt_a_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Honestly? A little bit. It'd be easier to deal with.",
+		"next": "converge_friday"
+	},
+	"c8alt_b_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I know. I know it did.",
+		"next": "c8alt_b_j2"
+	},
+	"c8alt_b_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I'm sorry. Really.",
+		"next": "converge_friday"
+	},
+	"c8alt_c_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...okay. Yeah. We can do that.",
+		"next": "c8alt_c_n1"
+	},
+	"c8alt_c_n1": {
+		"type": "narrator",
+		"text": "Can you though?",
+		"next": "converge_friday"
+	},
+	"converge_friday": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "So. Friday. Are we still doing the thing? Because there's a sequel documentary. He finds a MATCHING doorknob. From the same HOUSE.",
+		"next": "converge_p1"
+	},
+	"converge_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "...of course there's a sequel.",
+		"next": "converge_j2"
+	},
+	"converge_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Of COURSE there's a sequel.",
+		"next": "converge_j3"
+	},
+	"converge_j3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "So? Friday?",
+		"next": "converge_p2"
+	},
+	"converge_p2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Friday.",
+		"next": "converge_j4"
+	},
+	"converge_j4": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Bring the good dip this time. Not the crime scene one.",
+		"next": "converge_p3"
+	},
+	"converge_p3": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "It was salsa verde, Jolynn. It's supposed to be green.",
+		"next": "converge_j5"
+	},
+	"converge_j5": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "It was AGGRESSIVE green. There's a difference.",
+		"next": "converge_p4"
+	},
+	"converge_p4": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "...I'll bring the other one.",
+		"next": "converge_j6"
+	},
+	"converge_j6": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Thank you. Talk later, loser.",
+		"next": "closing_n1"
+	},
+	"closing_n1": {
+		"type": "narrator",
+		"text": "She hangs up.",
+		"next": "closing_n2"
+	},
+	"closing_n2": {
+		"type": "narrator",
+		"text": "It's not fixed. But she called. And she said Friday.",
+		"next": "aftermath_end"
+	},
+	"aftermath_end": {
+		"type": "end"
+	}
+}

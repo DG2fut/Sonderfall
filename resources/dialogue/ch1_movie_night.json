@@ -1,0 +1,404 @@
+{
+	"start": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "See? SEE? He's CRYING. About a DOORKNOB. From 1847.",
+		"next": "p1"
+	},
+	"p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "That doorknob survived two world wars, Jolynn. Let the man feel things.",
+		"next": "j2"
+	},
+	"j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "You're defending the doorknob guy.",
+		"next": "p2"
+	},
+	"p2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "I'm EMPATHIZING with the doorknob guy. There's a difference.",
+		"next": "j3"
+	},
+	"j3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "You've been hanging out with Gio too much. You're starting to sound reasonable and it's freaking me out.",
+		"next": "j4"
+	},
+	"j4": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Oh wait, pause it. I need more of that dip. The good one. Not the one that looks like a crime scene.",
+		"next": "j5"
+	},
+	"j5": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Okay, unpause, I need to see if this man proposes to a door hinge.",
+		"next": "n1"
+	},
+	"n1": {
+		"type": "narrator",
+		"text": "Her phone buzzes. She glances at it. Her face changes.",
+		"next": "j6"
+	},
+	"j6": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...",
+		"next": "p3"
+	},
+	"p3": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "What?",
+		"next": "j7"
+	},
+	"j7": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Nothing. It's nothing.",
+		"next": "n2"
+	},
+	"n2": {
+		"type": "narrator",
+		"text": "Phone face-down. She's not watching the documentary anymore.",
+		"next": "n3"
+	},
+	"n3": {
+		"type": "narrator",
+		"text": "Another buzz. She picks it up. Reads. Puts it down harder.",
+		"next": "p4"
+	},
+	"p4": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Jolynn?",
+		"next": "j8"
+	},
+	"j8": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Did you tell someone.",
+		"next": "n4"
+	},
+	"n4": {
+		"type": "narrator",
+		"text": "The documentary is still playing. Doorknob man is talking about wood grain.",
+		"next": "p5"
+	},
+	"p5": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "What?",
+		"next": "j9"
+	},
+	"j9": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "About the therapy thing. Did you tell someone.",
+		"next": "n5"
+	},
+	"n5": {
+		"type": "narrator",
+		"text": "The documentary guy is explaining the history of brass fixtures in Colonial America. Neither of you are listening.",
+		"next": "branch_check"
+	},
+	"branch_check": {
+		"type": "narrator",
+		"text": "",
+		"condition": {
+			"type": "flag",
+			"flag": "told_gio",
+			"value": true
+		},
+		"next": "choice_5",
+		"condition_fail": "innocent_branch"
+	},
+	"choice_5": {
+		"type": "choice",
+		"speaker": "Jolynn",
+		"text": "About the therapy thing. Did you tell someone.",
+		"timed": true,
+		"timeout": 10.0,
+		"choices": [
+			{
+				"text": "I... yeah. I told Gio. I didn't think he'd--",
+				"next": "c5a_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": -15},
+					{"character": "jolynn", "dimension": "respect", "amount": -5}
+				],
+				"set_flags": {"admitted_in_person": true}
+			},
+			{
+				"text": "I mentioned something small to Gio. I was worried, I--",
+				"next": "c5b_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": -10},
+					{"character": "jolynn", "dimension": "respect", "amount": -5}
+				],
+				"set_flags": {"deflected_with_concern_in_person": true}
+			},
+			{
+				"text": "No. I didn't tell anyone.",
+				"next": "c5c_j1"
+			},
+			{
+				"text": "",
+				"next": "c5d_n1",
+				"is_silence": true,
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": -8},
+					{"character": "jolynn", "dimension": "closeness", "amount": -5}
+				],
+				"set_flags": {"silent_at_movie_night": true}
+			}
+		]
+	},
+	"c5a_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "You didn't think. That's the problem. You didn't think.",
+		"next": "c5a_n1"
+	},
+	"c5a_n1": {
+		"type": "narrator",
+		"text": "She's not yelling. That's worse.",
+		"next": "c5a_j2"
+	},
+	"c5a_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I asked you for one thing. ONE thing.",
+		"next": "converge_evening"
+	},
+	"c5b_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Worried. Everyone's always worried. My mom was worried. And she told my aunt, and my aunt told everyone, and--",
+		"next": "c5b_n1"
+	},
+	"c5b_n1": {
+		"type": "narrator",
+		"text": "She stops. She didn't mean to say that part.",
+		"next": "c5b_j2"
+	},
+	"c5b_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Forget it. It doesn't matter.",
+		"next": "c5b_p1"
+	},
+	"c5b_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Jolynn--",
+		"next": "c5b_j3"
+	},
+	"c5b_j3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I said forget it.",
+		"next": "converge_evening"
+	},
+	"c5c_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Gio knew. He told Ayden. Ayden told someone at work. Some girl I met TWICE just texted me saying she's \"proud of me for getting help.\" So either you told someone, or I'm losing my mind. Which one is it?",
+		"next": "choice_5c"
+	},
+	"choice_5c": {
+		"type": "choice",
+		"speaker": "[NAME]",
+		"text": "",
+		"choices": [
+			{
+				"text": "...okay. I told Gio. I'm sorry.",
+				"next": "c5c1_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": -20}
+				],
+				"set_flags": {"lied_then_admitted": true}
+			},
+			{
+				"text": "I swear I didn't tell anyone. I don't know how it got out.",
+				"next": "c5c2_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": -15}
+				],
+				"set_flags": {"lied_successfully": true}
+			}
+		]
+	},
+	"c5c1_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Cool. Great. Thanks for the two lies. The one to me and the one just now.",
+		"next": "converge_evening"
+	},
+	"c5c2_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...",
+		"next": "c5c2_n1"
+	},
+	"c5c2_n1": {
+		"type": "narrator",
+		"text": "She looks at you for a long time.",
+		"next": "c5c2_j2"
+	},
+	"c5c2_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Okay.",
+		"next": "c5c2_n2"
+	},
+	"c5c2_n2": {
+		"type": "narrator",
+		"text": "She doesn't believe you. But she doesn't have proof. And not having proof when you KNOW is its own kind of hell.",
+		"next": "converge_evening"
+	},
+	"c5d_n1": {
+		"type": "narrator",
+		"text": "Documentary plays. Silence.",
+		"next": "c5d_j1"
+	},
+	"c5d_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Your silence is VERY loud right now, [NAME].",
+		"next": "converge_evening"
+	},
+	"innocent_branch": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I just... I don't understand. I only told you. How does a random girl from Ayden's office know about my therapy?",
+		"condition": {
+			"type": "flag",
+			"flag": "secret_leaked_externally",
+			"value": true
+		},
+		"next": "innocent_p1"
+	},
+	"innocent_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "I don't know. But I didn't say anything. I promise.",
+		"next": "innocent_j2"
+	},
+	"innocent_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...",
+		"next": "innocent_j3"
+	},
+	"innocent_j3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "You know what the worst part is? I believe you. And it still got out. So what's even the point of trusting people if it doesn't matter?",
+		"next": "innocent_n1",
+		"set_flags": {
+			"trust_questioned_universally": true,
+			"player_is_innocent": true
+		}
+	},
+	"innocent_n1": {
+		"type": "narrator",
+		"text": "She's not asking you. She's asking the room.",
+		"next": "converge_evening"
+	},
+	"converge_evening": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I think I need to... I'm gonna go. Or you should go. Whoever's apartment this isn't.",
+		"next": "converge_p1"
+	},
+	"converge_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Jolynn--",
+		"next": "converge_j2"
+	},
+	"converge_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I'm not mad. Or, I am mad. I don't know. I just need to not be around people for a while. Is that okay?",
+		"next": "choice_6"
+	},
+	"choice_6": {
+		"type": "choice",
+		"speaker": "[NAME]",
+		"text": "",
+		"choices": [
+			{
+				"text": "Yeah. Take whatever time you need.",
+				"next": "c6a_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "respect", "amount": 5}
+				]
+			},
+			{
+				"text": "Can we at least talk about it first?",
+				"next": "c6b_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "respect", "amount": -3},
+					{"character": "jolynn", "dimension": "empathy", "amount": 3}
+				]
+			},
+			{
+				"text": "I hate this.",
+				"next": "c6c_j1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "closeness", "amount": 5}
+				]
+			}
+		]
+	},
+	"c6a_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Thanks.",
+		"next": "c6a_n1"
+	},
+	"c6a_n1": {
+		"type": "narrator",
+		"text": "She doesn't look at you.",
+		"next": "closing_n1"
+	},
+	"c6b_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "We ARE talking about it. This is me talking about it. This is me saying I need space. That's talking about it.",
+		"next": "c6b_p1"
+	},
+	"c6b_p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "...right. Okay.",
+		"next": "closing_n1"
+	},
+	"c6c_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...yeah. Me too.",
+		"next": "closing_n1"
+	},
+	"closing_n1": {
+		"type": "narrator",
+		"text": "The documentary is still playing. Doorknob man has found a rare Georgian handle. He's weeping with joy.",
+		"next": "closing_n2"
+	},
+	"closing_n2": {
+		"type": "narrator",
+		"text": "The doorknob documentary still has forty minutes left. You watch it alone. The man finds the doorknob he's been searching for his entire life. He holds it like it's a newborn. You feel something but you're not sure what.",
+		"next": "movie_night_end"
+	},
+	"movie_night_end": {
+		"type": "end"
+	}
+}

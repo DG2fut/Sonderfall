@@ -1,0 +1,124 @@
+{
+	"start": {
+		"type": "narrator",
+		"text": "Day 3. The street outside the convenience store. The air smells like exhaust and someone else's bad decisions.",
+		"mood": "dry",
+		"next": "shopkeeper_tired"
+	},
+	"shopkeeper_tired": {
+		"type": "dialogue",
+		"speaker": "Shopkeeper",
+		"text": "You look tired.",
+		"next": "player_question_observation"
+	},
+	"player_question_observation": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Is that a question or an observation?",
+		"next": "shopkeeper_both"
+	},
+	"shopkeeper_both": {
+		"type": "dialogue",
+		"speaker": "Shopkeeper",
+		"text": "Both. Buy some vitamin C.",
+		"next": "narrator_cat_appears"
+	},
+	"narrator_cat_appears": {
+		"type": "narrator",
+		"text": "A cat. It looks at you like you owe it money.",
+		"mood": "dry",
+		"next": "narrator_cat_leaves"
+	},
+	"narrator_cat_leaves": {
+		"type": "narrator",
+		"text": "It has decided you are not worth its time.",
+		"mood": "dry",
+		"next": "street_branch_told_gio"
+	},
+	"street_branch_told_gio": {
+		"type": "narrator",
+		"text": "",
+		"condition": {"type": "flag", "flag": "told_gio", "value": true},
+		"condition_fail": "street_branch_kept_secret",
+		"next": "coworker_approaches"
+	},
+	"coworker_approaches": {
+		"type": "dialogue",
+		"speaker": "Coworker",
+		"text": "Hey, [NAME]! Quick question — is Jolynn okay? Gio mentioned she was going through something and I just wanted to—",
+		"next": "player_wait_what"
+	},
+	"player_wait_what": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Wait. What?",
+		"next": "coworker_backpedal"
+	},
+	"coworker_backpedal": {
+		"type": "dialogue",
+		"speaker": "Coworker",
+		"text": "Oh, was it — sorry, was that not supposed to be—? He just mentioned it to Ayden and—",
+		"next": "narrator_there_it_is"
+	},
+	"narrator_there_it_is": {
+		"type": "narrator",
+		"text": "There it is.",
+		"mood": "gut_punch",
+		"next": "narrator_chain_reaction"
+	},
+	"narrator_chain_reaction": {
+		"type": "narrator",
+		"text": "You told Gio. Gio told Ayden. Ayden mentioned it at work. The coworker heard it from someone who heard it from someone. Your twelve words have now reached people Jolynn wouldn't recognize in a lineup.",
+		"mood": "devastating",
+		"next": "narrator_no_villain"
+	},
+	"narrator_no_villain": {
+		"type": "narrator",
+		"text": "This is how it always works. Nobody is the villain. Everyone was just talking. And now everyone knows.",
+		"mood": "resigned",
+		"set_flags": {"secret_leaked": true, "leak_discovered_on_street": true},
+		"next": "end_told_gio"
+	},
+	"end_told_gio": {
+		"type": "end",
+		"text": "",
+		"next_scene": "ch1_confrontation"
+	},
+	"street_branch_kept_secret": {
+		"type": "narrator",
+		"text": "Your phone buzzes.",
+		"mood": "neutral",
+		"condition": {"type": "not_flag", "flag": "told_gio", "value": true},
+		"next": "gio_text_1"
+	},
+	"gio_text_1": {
+		"type": "dialogue",
+		"speaker": "Gio (text)",
+		"text": "Hey, has Jolynn mentioned anything to you about going through something? Ayden said he heard from somewhere that she's been having a hard time.",
+		"next": "narrator_still_got_out"
+	},
+	"narrator_still_got_out": {
+		"type": "narrator",
+		"text": "You didn't tell anyone. And it still got out.",
+		"mood": "devastating",
+		"next": "player_text_where"
+	},
+	"player_text_where": {
+		"type": "dialogue",
+		"speaker": "[NAME] (text)",
+		"text": "Where's he hearing that?",
+		"next": "gio_text_2"
+	},
+	"gio_text_2": {
+		"type": "dialogue",
+		"speaker": "Gio (text)",
+		"text": "Not sure. Just wanted to check in. She hasn't answered my texts today.",
+		"set_flags": {"secret_leaked_externally": true},
+		"next": "end_kept_secret"
+	},
+	"end_kept_secret": {
+		"type": "end",
+		"text": "",
+		"next_scene": "ch1_confrontation"
+	}
+}

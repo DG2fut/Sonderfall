@@ -1,0 +1,17 @@
+[gd_resource type="SpriteFrames" load_steps=13 format=3]
+
+[ext_resource type="Texture2D" uid://d16a1606d39d path="res://assets/art/characters/mc/idle_down.png" id="1_tex"]
+[ext_resource type="Texture2D" uid://a160532fd15c path="res://assets/art/characters/mc/idle_up.png" id="2_tex"]
+[ext_resource type="Texture2D" uid://c03debfcd2ec path="res://assets/art/characters/mc/idle_left.png" id="3_tex"]
+[ext_resource type="Texture2D" uid://9c9f6ca38456 path="res://assets/art/characters/mc/idle_right.png" id="4_tex"]
+[ext_resource type="Texture2D" uid://623345f78a16 path="res://assets/art/characters/mc/walk_down_1.png" id="5_tex"]
+[ext_resource type="Texture2D" uid://e7a03b484a7f path="res://assets/art/characters/mc/walk_down_2.png" id="6_tex"]
+[ext_resource type="Texture2D" uid://c8681e6ba0e7 path="res://assets/art/characters/mc/walk_up_1.png" id="7_tex"]
+[ext_resource type="Texture2D" uid://7a64bd52b4b7 path="res://assets/art/characters/mc/walk_up_2.png" id="8_tex"]
+[ext_resource type="Texture2D" uid://6e5b4a75f765 path="res://assets/art/characters/mc/walk_left_1.png" id="9_tex"]
+[ext_resource type="Texture2D" uid://50d50282fc33 path="res://assets/art/characters/mc/walk_left_2.png" id="10_tex"]
+[ext_resource type="Texture2D" uid://a389288ca33f path="res://assets/art/characters/mc/walk_right_1.png" id="11_tex"]
+[ext_resource type="Texture2D" uid://d94eb15a5eb2 path="res://assets/art/characters/mc/walk_right_2.png" id="12_tex"]
+
+[resource]
+animations = [{"frames": [{"duration": 1.0, "texture": ExtResource("1_tex")}], "loop": true, "name": &"idle_down", "speed": 1.0}, {"frames": [{"duration": 1.0, "texture": ExtResource("2_tex")}], "loop": true, "name": &"idle_up", "speed": 1.0}, {"frames": [{"duration": 1.0, "texture": ExtResource("3_tex")}], "loop": true, "name": &"idle_left", "speed": 1.0}, {"frames": [{"duration": 1.0, "texture": ExtResource("4_tex")}], "loop": true, "name": &"idle_right", "speed": 1.0}, {"frames": [{"duration": 1.0, "texture": ExtResource("5_tex")}, {"duration": 1.0, "texture": ExtResource("6_tex")}], "loop": true, "name": &"walk_down", "speed": 6.0}, {"frames": [{"duration": 1.0, "texture": ExtResource("7_tex")}, {"duration": 1.0, "texture": ExtResource("8_tex")}], "loop": true, "name": &"walk_up", "speed": 6.0}, {"frames": [{"duration": 1.0, "texture": ExtResource("9_tex")}, {"duration": 1.0, "texture": ExtResource("10_tex")}], "loop": true, "name": &"walk_left", "speed": 6.0}, {"frames": [{"duration": 1.0, "texture": ExtResource("11_tex")}, {"duration": 1.0, "texture": ExtResource("12_tex")}], "loop": true, "name": &"walk_right", "speed": 6.0}]

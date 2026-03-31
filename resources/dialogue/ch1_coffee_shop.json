@@ -1,0 +1,567 @@
+{
+	"start": {
+		"type": "narrator",
+		"text": "You've been here for about ten minutes. The barista spelled your name wrong on the cup again. Today you're \"[MISSPELLED_NAME].\"",
+		"next": "n1"
+	},
+	"n1": {
+		"type": "narrator",
+		"text": "You'd correct them, but honestly it's kind of funny at this point.",
+		"next": "n2"
+	},
+	"n2": {
+		"type": "narrator",
+		"text": "Jolynn walks in. Sits down.",
+		"next": "j1"
+	},
+	"j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Hey.",
+		"next": "p1"
+	},
+	"p1": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Hey.",
+		"next": "j2"
+	},
+	"j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "You order already?",
+		"next": "p2"
+	},
+	"p2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Yeah. Got you the usual.",
+		"next": "j3"
+	},
+	"j3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "The seven dollar one?",
+		"next": "p3"
+	},
+	"p3": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "The seven dollar one.",
+		"next": "j4"
+	},
+	"j4": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "My hero.",
+		"next": "j5"
+	},
+	"j5": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "This tastes like someone described coffee to a machine and the machine tried its best.",
+		"next": "p4"
+	},
+	"p4": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "And yet you get it every time.",
+		"next": "j6"
+	},
+	"j6": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Consistency is important. Even if what's consistent is mediocre.",
+		"next": "j7"
+	},
+	"j7": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Oh -- did you see that thing Ayden posted last night? The one with the cat?",
+		"next": "p5"
+	},
+	"p5": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "The one where it falls off the table?",
+		"next": "j8"
+	},
+	"j8": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "No, the other one. Where it's sitting in the salad bowl and the owner's just... standing there. Defeated.",
+		"next": "p6"
+	},
+	"p6": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Oh my god, yeah. That cat has zero remorse.",
+		"next": "j9"
+	},
+	"j9": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "That cat is my role model.",
+		"next": "n3"
+	},
+	"n3": {
+		"type": "narrator",
+		"text": "She's doing the thing where she laughs and then stops a little too suddenly. You've known her long enough to notice.",
+		"next": "j10"
+	},
+	"j10": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "So, uh.",
+		"next": "j11"
+	},
+	"j11": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I wanna tell you something. And before you get weird about it -- please don't get weird about it.",
+		"next": "choice_1"
+	},
+	"choice_1": {
+		"type": "choice",
+		"phase": "face_scenario",
+		"choices": [
+			{
+				"text": "When have I ever been weird about anything?",
+				"next": "c1a_1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "closeness", "amount": 3}
+				]
+			},
+			{
+				"text": "I mean, you saying 'don't get weird' already made it weird.",
+				"next": "c1b_1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "respect", "amount": 5}
+				]
+			},
+			{
+				"text": "Okay. I'm listening.",
+				"next": "c1c_1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": 3}
+				]
+			}
+		]
+	},
+	"c1a_1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Literally last week. You made that face when I said I don't like dogs.",
+		"next": "c1a_2"
+	},
+	"c1a_2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "That's because that's an INSANE thing to say.",
+		"next": "c1a_3"
+	},
+	"c1a_3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "They're too needy! They follow you around with those eyes--",
+		"next": "c1a_4"
+	},
+	"c1a_4": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Jolynn.",
+		"next": "c1a_5"
+	},
+	"c1a_5": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Right. Okay. Shutting up. Here goes.",
+		"next": "j12"
+	},
+	"c1b_1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...yeah, fair. I'm bad at this.",
+		"next": "c1b_2"
+	},
+	"c1b_2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "You're fine. Go ahead.",
+		"next": "j12"
+	},
+	"c1c_1": {
+		"type": "narrator",
+		"text": "She nods. Takes a breath.",
+		"next": "j12"
+	},
+	"j12": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I've been, uh. Going to therapy. Like, seeing someone. A therapist. After that whole... thing. In March.",
+		"next": "j13"
+	},
+	"j13": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "It's not a big deal or anything. I just thought you should know. Or whatever.",
+		"next": "j14"
+	},
+	"j14": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Anyway. That latte place on Fifth closed, did you hear? The one with the weird mural.",
+		"next": "n4"
+	},
+	"n4": {
+		"type": "narrator",
+		"text": "She changed the subject in 0.4 seconds flat. That's her personal record.",
+		"next": "choice_2"
+	},
+	"choice_2": {
+		"type": "choice",
+		"phase": "make_choice",
+		"timed": true,
+		"timeout": 12.0,
+		"choices": [
+			{
+				"text": "Hey. I'm glad you told me.",
+				"next": "c2a_1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": 15},
+					{"character": "jolynn", "dimension": "empathy", "amount": 10}
+				],
+				"set_flags": {"responded_with_care": true}
+			},
+			{
+				"text": "Wait -- a breakdown? Are you okay? What happened?",
+				"next": "c2b_1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "empathy", "amount": 8},
+					{"character": "jolynn", "dimension": "trust", "amount": -3}
+				],
+				"set_flags": {"pushed_for_details": true}
+			},
+			{
+				"text": "Oh nice, I've been thinking about going too actually.",
+				"next": "c2c_1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "empathy", "amount": -5},
+					{"character": "jolynn", "dimension": "closeness", "amount": 5}
+				],
+				"set_flags": {"made_it_about_self": true}
+			},
+			{
+				"text": "...",
+				"next": "c2d_1",
+				"is_silence": true,
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": 5},
+					{"character": "jolynn", "dimension": "respect", "amount": 8}
+				],
+				"set_flags": {"chose_silence": true}
+			}
+		]
+	},
+	"c2a_1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...yeah?",
+		"next": "c2a_2"
+	},
+	"c2a_2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Yeah. Seriously.",
+		"next": "c2a_3"
+	},
+	"c2a_3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Cool. Okay. Thanks. That's... yeah. Cool.",
+		"next": "c2a_4"
+	},
+	"c2a_4": {
+		"type": "narrator",
+		"text": "She said \"cool\" three times. She does that when she doesn't know what to do with a genuine emotion.",
+		"next": "j15"
+	},
+	"c2b_1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Whoa, whoa. I said don't make it weird. That's like three questions in two seconds.",
+		"next": "c2b_2"
+	},
+	"c2b_2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Sorry, I just--",
+		"next": "c2b_3"
+	},
+	"c2b_3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I know. I know you mean well. Just... not today, okay? I already hit my vulnerability quota for the month.",
+		"next": "j15"
+	},
+	"c2c_1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Oh. Cool. Good for you.",
+		"next": "c2c_2"
+	},
+	"c2c_2": {
+		"type": "narrator",
+		"text": "That was a very specific kind of \"good for you.\" The kind that means \"I just handed you something fragile and you put it down to talk about yourself.\"",
+		"next": "c2c_3"
+	},
+	"c2c_3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "So yeah. Fifth Street. The mural place. Gone.",
+		"next": "j15"
+	},
+	"c2d_1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...you're not gonna make it a whole thing?",
+		"next": "c2d_2"
+	},
+	"c2d_2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Nope.",
+		"next": "c2d_3"
+	},
+	"c2d_3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...huh.",
+		"next": "c2d_4"
+	},
+	"c2d_4": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "That mural place on Fifth closed.",
+		"next": "c2d_5"
+	},
+	"c2d_5": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "The one with the dolphin fighting a helicopter?",
+		"next": "c2d_6"
+	},
+	"c2d_6": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "That was CLEARLY a whale.",
+		"next": "j15"
+	},
+	"j15": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Oh, also, you know what I found out? Gio irons his jeans. Like, with an actual iron. Who does that?",
+		"next": "p7"
+	},
+	"p7": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "That's... extremely on brand for him.",
+		"next": "j16"
+	},
+	"j16": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Right?? I love the guy but sometimes he's like a 45-year-old in a 23-year-old's body.",
+		"next": "j17"
+	},
+	"j17": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Okay but actually though -- the thing I said before. About the therapist stuff. Can you not mention it to anyone? Like, anyone anyone. Not Gio, not people at work, nobody.",
+		"next": "p8"
+	},
+	"p8": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Yeah, of course.",
+		"next": "j18"
+	},
+	"j18": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I mean it. I know how it sounds, but I'm serious. It's just... mine. You know? I want it to be mine for a while.",
+		"next": "choice_3"
+	},
+	"choice_3": {
+		"type": "choice",
+		"phase": "face_scenario",
+		"choices": [
+			{
+				"text": "It's yours. I won't say a word.",
+				"next": "c3a_1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": 10}
+				],
+				"set_flags": {"promised_jolynn": true}
+			},
+			{
+				"text": "Is everything alright, though? Like, genuinely?",
+				"next": "c3b_1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "empathy", "amount": 5},
+					{"character": "jolynn", "dimension": "trust", "amount": 3}
+				],
+				"set_flags": {"promised_jolynn": true}
+			},
+			{
+				"text": "I'll try. But like, if I'm genuinely worried about you--",
+				"next": "c3c_1",
+				"relationship_effects": [
+					{"character": "jolynn", "dimension": "trust", "amount": -5},
+					{"character": "jolynn", "dimension": "respect", "amount": 8}
+				],
+				"set_flags": {"conditional_promise": true}
+			}
+		]
+	},
+	"c3a_1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Okay. Thank you.",
+		"next": "c3a_2"
+	},
+	"c3a_2": {
+		"type": "narrator",
+		"text": "She looks at you for a second longer than normal. Then back to her coffee.",
+		"next": "c3a_3"
+	},
+	"c3a_3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "This latte is still terrible, by the way.",
+		"next": "c3a_4"
+	},
+	"c3a_4": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Noted.",
+		"next": "j19"
+	},
+	"c3b_1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "...yeah. I think so. I'm working on it. That's literally what the therapy is for.",
+		"next": "c3b_2"
+	},
+	"c3b_2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Right. Yeah, sorry. Won't bring it up again.",
+		"next": "c3b_3"
+	},
+	"c3b_3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "It's okay. Just... keep it between us?",
+		"next": "c3b_4"
+	},
+	"c3b_4": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Done.",
+		"next": "j19"
+	},
+	"c3c_1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Then talk to ME. Not about me. There's a difference. Big difference.",
+		"next": "c3c_2"
+	},
+	"c3c_2": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "...that's fair.",
+		"next": "c3c_3"
+	},
+	"c3c_3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Yeah it is.",
+		"next": "j19"
+	},
+	"j19": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "So are we still doing movie night Friday? Because I found this documentary about a guy who collects antique doorknobs and I need someone to suffer through it with me.",
+		"next": "p9"
+	},
+	"p9": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "How long is it?",
+		"next": "j20"
+	},
+	"j20": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Two hours and forty minutes.",
+		"next": "p10"
+	},
+	"p10": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Jolynn.",
+		"next": "j21"
+	},
+	"j21": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "He cries about a doorknob from 1847. CRIES, [NAME]. Real tears.",
+		"next": "p11"
+	},
+	"p11": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "...I'll bring snacks.",
+		"next": "j22"
+	},
+	"j22": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "You're the only person I can count on.",
+		"next": "j23"
+	},
+	"j23": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Same time next week? Same terrible latte?",
+		"next": "p12"
+	},
+	"p12": {
+		"type": "dialogue",
+		"speaker": "[NAME]",
+		"text": "Wouldn't miss it.",
+		"next": "j24"
+	},
+	"j24": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "Later, loser.",
+		"next": "n5"
+	},
+	"n5": {
+		"type": "narrator",
+		"text": "You sit there for a minute after she goes. The coffee shop feels a little bigger when she's not in it. A little quieter.",
+		"next": "n6"
+	},
+	"n6": {
+		"type": "narrator",
+		"text": "That was a good conversation. Remember that. It matters later.",
+		"set_flags": {"ch1_coffee_scene_complete": true},
+		"next": "end"
+	},
+	"end": {
+		"type": "end"
+	}
+}

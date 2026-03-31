@@ -1,0 +1,168 @@
+[gd_scene load_steps=2 format=3 uid="uid://gio_apartment"]
+
+[ext_resource type="Script" path="res://scenes/chapter_1/gio_apartment.gd" id="1_scene"]
+[ext_resource type="Script" path="res://scripts/dialogue_system.gd" id="2_dialogue"]
+
+[node name="GioApartment" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_scene")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14, 0.10, 0.06, 1)
+
+[node name="DialogueSystem" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("2_dialogue")
+
+[node name="PortraitLeft" type="TextureRect" parent="DialogueSystem"]
+layout_mode = 1
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_top = -540.0
+offset_right = 400.0
+offset_bottom = -220.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 0
+
+[node name="PortraitRight" type="TextureRect" parent="DialogueSystem"]
+layout_mode = 1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -400.0
+offset_top = -540.0
+offset_right = -80.0
+offset_bottom = -220.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 0
+
+[node name="DialoguePanel" type="PanelContainer" parent="DialogueSystem"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = -220.0
+offset_right = -40.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="DialogueSystem/DialoguePanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DialogueSystem/DialoguePanel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SpeakerLabel" type="Label" parent="DialogueSystem/DialoguePanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="TextLabel" type="RichTextLabel" parent="DialogueSystem/DialoguePanel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 120)
+bbcode_enabled = true
+scroll_active = false
+
+[node name="ContinueIndicator" type="Control" parent="DialogueSystem/DialoguePanel"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -30.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Arrow" type="Label" parent="DialogueSystem/DialoguePanel/ContinueIndicator"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "▼"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="DialogueSystem"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_top = -480.0
+offset_right = 300.0
+offset_bottom = -240.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 8
+
+[node name="TimerBar" type="ProgressBar" parent="DialogueSystem/ChoicesContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 6)
+max_value = 12.0
+value = 12.0
+show_percentage = false
+
+[node name="NarratorPanel" type="PanelContainer" parent="DialogueSystem"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -450.0
+offset_top = -80.0
+offset_right = 450.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="DialogueSystem/NarratorPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 20
+
+[node name="NarratorLabel" type="RichTextLabel" parent="DialogueSystem/NarratorPanel/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = true
+scroll_active = false

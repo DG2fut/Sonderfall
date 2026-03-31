@@ -1,0 +1,17 @@
+# Godot editor cache
+.godot/
+
+# Godot imports
+.import/
+
+# Mono
+.mono/
+data_*/
+mono_crash.*.json
+
+# System
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

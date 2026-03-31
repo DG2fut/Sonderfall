@@ -1,0 +1,269 @@
+{
+	"start": {
+		"type": "narrator",
+		"text": "One more thing before this chapter ends. You saw your side. Now you're going to see hers.",
+		"phase": "perspective_shift",
+		"next": "ps_scene1_n1"
+	},
+	"ps_scene1_n1": {
+		"type": "narrator",
+		"text": "Three weeks before the coffee shop.",
+		"next": "ps_scene1_j1"
+	},
+	"ps_scene1_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Okay. Today. You're gonna tell [NAME]. You practiced. You're ready. It's just words.)",
+		"next": "ps_scene1_j2"
+	},
+	"ps_scene1_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I've been seeing a therapist.",
+		"next": "ps_scene1_j3"
+	},
+	"ps_scene1_j3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I've been seeing a therapist.",
+		"next": "ps_scene1_j4"
+	},
+	"ps_scene1_j4": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I've been seeing a therapist?",
+		"next": "ps_scene1_j5"
+	},
+	"ps_scene1_j5": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Why does it sound like a question. It's not a question. You ARE seeing a therapist.)",
+		"next": "ps_scene1_j6"
+	},
+	"ps_scene1_j6": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "I've been... going to therapy. Because of. The thing. In March.",
+		"next": "ps_scene1_j7"
+	},
+	"ps_scene1_j7": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Nailed it. Oscar-worthy. Truly.)",
+		"next": "ps_scene1_j8"
+	},
+	"ps_scene1_j8": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(I picked [NAME] because they don't do the face. Everyone else does the face. Mom does the face. Gio does the face but politely. Ayden does the face but it looks like indigestion so it's harder to tell. But [NAME] just... listens.)",
+		"next": "ps_scene2_n1"
+	},
+	"ps_scene2_n1": {
+		"type": "narrator",
+		"text": "Same coffee shop. Same conversation. Different everything.",
+		"next": "ps_scene2_j1"
+	},
+	"ps_scene2_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Go in. GO IN. It's a coffee shop not a shark tank.)",
+		"next": "ps_scene3_j1"
+	},
+	"ps_scene3_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Okay. Open with the latte thing. Good. Normal. Now just... find the moment.)",
+		"next": "ps_scene3_j2"
+	},
+	"ps_scene3_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(There's no right moment. Make a moment.)",
+		"next": "ps_scene3_branch_care",
+		"condition": {"type": "flag", "flag": "responded_with_care", "value": true},
+		"condition_fail": "ps_scene3_branch_details"
+	},
+	"ps_scene3_branch_care": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(...they didn't flinch. They didn't do the face. They just said a thing that was... kind? Without being weird? Is this what that feels like?)",
+		"next": "ps_scene3_care_2"
+	},
+	"ps_scene3_care_2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(I'm saying \"cool\" too many times. Stop saying cool.)",
+		"next": "ps_scene4_j1"
+	},
+	"ps_scene3_branch_details": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Too many questions. Too fast. I needed \"okay\" not \"tell me everything.\" They're not asking for me. They're asking because NOT asking would make them feel like a bad friend.)",
+		"condition": {"type": "flag", "flag": "pushed_for_details", "value": true},
+		"condition_fail": "ps_scene3_branch_self",
+		"next": "ps_scene4_j1"
+	},
+	"ps_scene3_branch_self": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Did they just — I just opened my chest and showed them the wound and they said \"oh cool, I have a similar shirt.\")",
+		"condition": {"type": "flag", "flag": "made_it_about_self", "value": true},
+		"condition_fail": "ps_scene3_branch_silence",
+		"next": "ps_scene4_j1"
+	},
+	"ps_scene3_branch_silence": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(They're not saying anything. Most people rush to fill silence because silence makes THEM uncomfortable. They're just... sitting with it. With me.)",
+		"condition": {"type": "flag", "flag": "chose_silence", "value": true},
+		"condition_fail": "ps_scene4_j1",
+		"next": "ps_scene3_silence_2"
+	},
+	"ps_scene3_silence_2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(That might be the nicest thing anyone's done in a while and it's literally just \"not talking.\" The bar is underground.)",
+		"next": "ps_scene4_j1"
+	},
+	"ps_scene4_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(I told someone. I actually told someone. And the world didn't end.)",
+		"next": "ps_scene4_j2"
+	},
+	"ps_scene4_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(They promised not to tell. People keep promises. Some people keep promises.)",
+		"next": "ps_scene4_j3"
+	},
+	"ps_scene4_j3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Mom promised too. And she told Auntie Mika \"because she was worried.\" And Auntie Mika told everyone at the New Year's dinner because \"family doesn't keep secrets.\" And then everyone had advice. Yoga. Meditation. Church. Turmeric.)",
+		"next": "ps_scene4_j4"
+	},
+	"ps_scene4_j4": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(I stopped going. For six months.)",
+		"next": "ps_scene4_j5"
+	},
+	"ps_scene4_j5": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "([NAME] is not Mom. [NAME] is different.)",
+		"next": "ps_scene4_j6"
+	},
+	"ps_scene4_j6": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Please be different.)",
+		"next": "ps_scene5_n1"
+	},
+	"ps_scene5_n1": {
+		"type": "narrator",
+		"text": "Jolynn on her couch. Getting ready for movie night. Good mood.",
+		"next": "ps_scene5_n2"
+	},
+	"ps_scene5_n2": {
+		"type": "narrator",
+		"text": "Phone buzzes. She reads the text from the coworker about being \"proud of her.\"",
+		"next": "ps_scene5_j1"
+	},
+	"ps_scene5_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(...)",
+		"next": "ps_scene5_j2"
+	},
+	"ps_scene5_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(How.)",
+		"next": "ps_scene5_j3"
+	},
+	"ps_scene5_j3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(How does she know. I've met this person TWICE.)",
+		"next": "ps_scene5_j4"
+	},
+	"ps_scene5_j4": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Someone told. Someone told someone who told someone who told her.)",
+		"next": "ps_scene5_j5"
+	},
+	"ps_scene5_j5": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(I only told one person.)",
+		"next": "ps_scene6_j1"
+	},
+	"ps_scene6_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(I could cancel. Say I'm sick.)",
+		"next": "ps_scene6_j2"
+	},
+	"ps_scene6_j2": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(But if I cancel, they'll know something's wrong. And if they know, they'll ask. And if they ask—)",
+		"next": "ps_scene6_j3"
+	},
+	"ps_scene6_j3": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Just do the evening. Act normal. Figure it out later.)",
+		"next": "ps_scene6_n1"
+	},
+	"ps_scene6_n1": {
+		"type": "narrator",
+		"text": "Doorbell.",
+		"next": "ps_scene6_j4"
+	},
+	"ps_scene6_j4": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(Be normal. Be NORMAL.)",
+		"next": "ps_scene7_n1"
+	},
+	"ps_scene7_n1": {
+		"type": "narrator",
+		"text": "What you didn't know — what you couldn't know — is that this isn't the first time.",
+		"next": "ps_scene7_aunt"
+	},
+	"ps_scene7_aunt": {
+		"type": "dialogue",
+		"speaker": "Aunt",
+		"text": "Jolynn, sweetheart, your mom told me about the... the therapy thing. There's no shame in it. Your cousin went through something similar. Have you tried yoga?",
+		"next": "ps_scene7_n2"
+	},
+	"ps_scene7_n2": {
+		"type": "narrator",
+		"text": "Jolynn's mother told her aunt. The aunt told the rest of the family. The family had opinions. Jolynn stopped going to therapy for six months.",
+		"next": "ps_scene7_j1"
+	},
+	"ps_scene7_j1": {
+		"type": "dialogue",
+		"speaker": "Jolynn",
+		"text": "(I told Mom because I trusted her. She told Auntie because she was \"worried.\" Now everyone knows and nobody actually helped.)",
+		"next": "ps_scene7_n3"
+	},
+	"ps_scene7_n3": {
+		"type": "narrator",
+		"text": "Six months. That's how long it took her to go back.",
+		"next": "ps_scene8_n1"
+	},
+	"ps_scene8_n1": {
+		"type": "narrator",
+		"text": "You're you again.",
+		"next": "ps_end",
+		"set_flags": {"ch1_perspective_complete": true}
+	},
+	"ps_end": {
+		"type": "end"
+	}
+}

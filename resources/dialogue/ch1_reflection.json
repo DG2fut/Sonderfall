@@ -1,0 +1,89 @@
+{
+	"start": {
+		"type": "narrator",
+		"text": "Here's what happened.",
+		"phase": "reflection",
+		"next": "ref_leaked_check"
+	},
+	"ref_leaked_check": {
+		"type": "narrator",
+		"text": "Jolynn told you something personal at a coffee shop. She asked you not to share it. You shared it. It reached people she didn't want knowing.",
+		"condition": {"type": "flag", "flag": "secret_leaked", "value": true},
+		"condition_fail": "ref_innocent_path",
+		"next": "ref_leaked_not_innocent_check"
+	},
+	"ref_leaked_not_innocent_check": {
+		"type": "narrator",
+		"text": "Jolynn told you something personal at a coffee shop. She asked you not to share it. You didn't. It reached people anyway.",
+		"condition": {"type": "flag", "flag": "player_is_innocent", "value": true},
+		"condition_fail": "ref_rehearsal",
+		"next": "ref_rehearsal"
+	},
+	"ref_innocent_path": {
+		"type": "narrator",
+		"text": "Jolynn told you something personal at a coffee shop. She asked you not to share it. You didn't. It reached people anyway.",
+		"next": "ref_rehearsal"
+	},
+	"ref_rehearsal": {
+		"type": "narrator",
+		"text": "She rehearsed telling you for three weeks. She picked you specifically. You didn't know that at the time.",
+		"next": "ref_mother"
+	},
+	"ref_mother": {
+		"type": "narrator",
+		"text": "Her mother shared similar information about her when she was sixteen. She stopped going to therapy for six months after that. You didn't know that either.",
+		"next": "ref_understanding_check"
+	},
+	"ref_understanding_check": {
+		"type": "narrator",
+		"text": "When she asked if you understood why she was upset, you named it — the trust, the choice she made in telling you, what it meant to have that choice taken away.",
+		"condition": {"type": "flag", "flag": "demonstrated_understanding", "value": true},
+		"condition_fail": "ref_uncertainty_check",
+		"next": "ref_friday"
+	},
+	"ref_uncertainty_check": {
+		"type": "narrator",
+		"text": "When she asked if you understood, you said you weren't sure. She said that was the most honest thing you'd said all day.",
+		"condition": {"type": "flag", "flag": "admitted_uncertainty", "value": true},
+		"condition_fail": "ref_silence_check",
+		"next": "ref_friday"
+	},
+	"ref_silence_check": {
+		"type": "narrator",
+		"text": "When she asked you to respond, you chose silence. She noticed.",
+		"condition": {"type": "flag", "flag": "chose_silence", "value": true},
+		"condition_fail": "ref_friday",
+		"next": "ref_friday"
+	},
+	"ref_friday": {
+		"type": "narrator",
+		"text": "She called you on Friday. She said \"bring the good dip.\" She said \"later, loser.\"",
+		"next": "ref_innocent_apology_check"
+	},
+	"ref_innocent_apology_check": {
+		"type": "narrator",
+		"text": "She also apologized for assuming it was you.",
+		"condition": {"type": "flag", "flag": "player_is_innocent", "value": true},
+		"condition_fail": "ref_pause",
+		"next": "ref_pause"
+	},
+	"ref_pause": {
+		"type": "narrator",
+		"text": "...",
+		"next": "ref_thats_what_happened"
+	},
+	"ref_thats_what_happened": {
+		"type": "narrator",
+		"text": "That's what happened.",
+		"next": "ref_chapter_card"
+	},
+	"ref_chapter_card": {
+		"type": "narrator",
+		"text": "CHAPTER 1: STONE OCEAN OF TRUST",
+		"set_flags": {"ch1_complete": true},
+		"next": "ref_end"
+	},
+	"ref_end": {
+		"type": "end"
+	}
+}
