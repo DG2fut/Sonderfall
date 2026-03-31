@@ -2,6 +2,8 @@
 
 **A procedural game for training empathy & conflict resolution using Godot Engine.**
 
+* Dev Note: Chapter 1 has been released, Chapter 2 and further shall be added eventually * 
+
 Every choice leaves a mark. You just can't see the scars until the perspective shifts.
 
 ---
